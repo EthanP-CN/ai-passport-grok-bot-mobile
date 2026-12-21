@@ -28,8 +28,8 @@
 - 命令：
 
 ```bash
-npx --yes lv_font_conv@1.5.3 --font /path/to/NotoSansSC.ttf --range 0x20-0x7E --symbols '上下人入切列名器回对尚式待按换接方无显暂未机法测确示称表认试话语返连键长音' --size 16 --bpp 4 --format lvgl --no-compress --lv-font-name app_font_16 --lv-include lvgl.h --output assets/fonts/app_font_16.c
-npx --yes lv_font_conv@1.5.3 --font /path/to/NotoSansSC.ttf --range 0x20-0x7E --symbols '上下人入切列名器回对尚式待按换接方无显暂未机法测确示称表认试话语返连键长音' --size 20 --bpp 4 --format lvgl --no-compress --lv-font-name app_font_20 --lv-include lvgl.h --output assets/fonts/app_font_20.c
+npx --yes lv_font_conv@1.5.3 --font /path/to/NotoSansSC.ttf --range 0x20-0x7E --symbols '上下人住保先入写别发名听启和器回在地址填复失存密对尚已开手打按接无显暂未本机查正法清点热电看确示称网置联脑认识话语说请败返进连送配钥键长除音' --size 16 --bpp 4 --format lvgl --no-compress --lv-font-name app_font_16 --lv-include lvgl.h --output assets/fonts/app_font_16.c
+npx --yes lv_font_conv@1.5.3 --font /path/to/NotoSansSC.ttf --range 0x20-0x7E --symbols '上下人住保先入写别发名听启和器回在地址填复失存密对尚已开手打按接无显暂未本机查正法清点热电看确示称网置联脑认识话语说请败返进连送配钥键长除音' --size 20 --bpp 4 --format lvgl --no-compress --lv-font-name app_font_20 --lv-include lvgl.h --output assets/fonts/app_font_20.c
 ```
 
 ## 图片（images）

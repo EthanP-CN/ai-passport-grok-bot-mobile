@@ -111,6 +111,18 @@ run_static_checks() {
             -o "${test_dir}/test_bot_catalog"
         "${test_dir}/test_bot_catalog"
     fi
+    if [[ -f main/app_config.c && -f tests/test_app_config.c ]]; then
+        "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Imain \
+            tests/test_app_config.c main/app_config.c \
+            -o "${test_dir}/test_app_config"
+        "${test_dir}/test_app_config"
+    fi
+    if [[ -f main/webhook_msg.c && -f tests/test_webhook_msg.c ]]; then
+        "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Imain \
+            tests/test_webhook_msg.c main/webhook_msg.c \
+            -o "${test_dir}/test_webhook_msg"
+        "${test_dir}/test_webhook_msg"
+    fi
     "${CC:-cc}" -std=c11 -Wall -Wextra -Werror -Icomponents/bsp/src \
         tests/test_bsp_display_rounding.c components/bsp/src/bsp_display_rounding.c \
         -o "${test_dir}/test_bsp_display_rounding"
